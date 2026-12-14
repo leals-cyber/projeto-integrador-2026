@@ -1,0 +1,88 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam class {
+  BackgroundColor White
+  BorderColor #263238
+  ArrowColor #263238
+}
+
+title Sist_interno_lab — Diagrama de Classes (Revisado)
+
+enum StatusAmostra {
+  COLETADA
+  EM_PROCESSAMENTO
+  EM_ANALISE
+  CONCLUIDA
+  RESERVA
+  DESCARTADA
+}
+
+enum PerfilUsuario {
+  RECEPCIONISTA
+  TECNICO
+  FARMACEUTICO_BIOMEDICO
+}
+
+class Paciente {
+  - id: int
+  - nome: String
+  - cpf: String
+  - dataNascimento: Date
+  + cadastrar(): void
+  + obterHistorico(): List<Movimentacao>
+}
+
+class Amostra {
+  - id: int
+  - codigoIdentificador: String
+  - tipoMaterial: String
+  - statusAtual: StatusAmostra
+  - dataColeta: DateTime
+  + cadastrar(): void
+  + buscarPorId(idAmostra: int): Amostra
+  + atualizarStatus(novoStatus: StatusAmostra): void
+  + estaDescartada(): boolean
+}
+
+class Descarte {
+  - id: int
+  - motivo: String
+  - dataDescarte: DateTime
+  + registrarMotivo(motivo: String): void
+}
+
+class Setor {
+  - id: int
+  - nomeSetor: String
+  - descricao: String
+  - ativo: boolean
+  + alocarAmostra(amostra: Amostra): void
+  + isAtivo(): boolean
+}
+
+class Movimentacao {
+  - id: int
+  - dataHora: DateTime
+  - statusAnterior: StatusAmostra
+  - statusNovo: StatusAmostra
+  - observacao: String
+  + registrarMovimento(): void
+}
+
+class Usuario {
+  - id: int
+  - nome: String
+  - matricula: String
+  - perfil: PerfilUsuario
+  + autenticar(): boolean
+  + temPermissao(): boolean
+}
+
+Paciente "1" -- "0..*" Amostra : possui >
+Amostra "1" -- "0..1" Descarte : gera >
+Amostra "1" -- "1..*" Movimentacao : registra >
+Setor "1" -- "0..*" Movimentacao : recebe >
+Usuario "1" -- "0..*" Movimentacao : realiza >
+Usuario "1" -- "0..*" Descarte : responsabiliza-se >
+
+@enduml
