@@ -1,0 +1,41 @@
+@startuml
+autonumber
+skinparam sequenceParticipant {
+  BackgroundColor #512DA8
+  FontColor White
+  BorderColor #311B92
+}
+
+title Diagrama de Sequência 1: Atualizar Status da Amostra (UC02)
+
+actor "Técnico : Usuario" as Tecnico
+participant "a : Amostra" as Amostra
+participant "m : Movimentacao" as Movimentacao
+participant "s : Setor" as Setor
+
+Tecnico -> Amostra : buscarPorId(idAmostra)
+activate Amostra
+Amostra --> Tecnico : amostraEncontrada
+
+Tecnico -> Amostra : estaDescartada()
+Amostra --> Tecnico : retorna boolean
+
+alt estaDescartada == true
+  Amostra --> Tecnico : Erro ("Amostra descartada não pode ser alterada")
+else estaDescartada == false
+  Tecnico -> Amostra : atualizarStatus(novoStatus)
+  Amostra -> Setor : alocarAmostra(a)
+  activate Setor
+  Setor --> Amostra : setorAtualizado
+  deactivate Setor
+
+  Amostra -> Movimentacao : registrarMovimento()
+  activate Movimentacao
+  Movimentacao --> Amostra : movimentacaoRegistrada
+  deactivate Movimentacao
+
+  Amostra --> Tecnico : Mensagem ("Status atualizado com sucesso!")
+end
+deactivate Amostra
+
+@enduml
