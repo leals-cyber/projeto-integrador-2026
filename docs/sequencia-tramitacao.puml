@@ -1,0 +1,32 @@
+@startuml
+autonumber
+skinparam sequenceParticipant {
+  BackgroundColor #512DA8
+  FontColor White
+  BorderColor #311B92
+}
+
+title Diagrama de Sequência 3: Registrar Tramitação Setorial (UC04)
+
+actor "Técnico : Usuario" as Tecnico
+participant "s : Setor" as Setor
+participant "a : Amostra" as Amostra
+participant "m : Movimentacao" as Movimentacao
+
+Tecnico -> Setor : isAtivo()
+activate Setor
+Setor --> Tecnico : retorna boolean
+
+alt ativo == false
+  Setor --> Tecnico : Erro ("Setor de destino inativo")
+else ativo == true
+  Tecnico -> Setor : alocarAmostra(a)
+  Setor -> Movimentacao : registrarMovimento()
+  activate Movimentacao
+  Movimentacao --> Setor : movimentacaoRegistrada
+  deactivate Movimentacao
+  Setor --> Tecnico : Mensagem ("Tramitação registrada com sucesso!")
+end
+deactivate Setor
+
+@enduml
