@@ -1,0 +1,4 @@
+Aulas 12 e 13 – 23/11/2026 (Do modelo normalizado ao banco criado)
+O que fiz: Aprofundei conceitos de modelo ER, chaves primárias (naturais/artificiais) e estrangeiras, anomalias e normalização (1FN, 2FN e 3FN), além da escrita de scripts `CREATE TABLE` com tipos adequados (`DECIMAL(10,2)` para valores monetários, evitando `FLOAT`), restrições (`NOT NULL`, `UNIQUE`, `DEFAULT`, `CHECK`, `FOREIGN KEY`) e ordem correta de execução.
+Onde travei: Organizar a ordem de criação e exclusão das tabelas respeitando dependências de chaves estrangeiras e escolher políticas de `ON DELETE` seguras.
+O que vou fazer na próxima semana: Finalizar e testar do zero os scripts `01_schema.sql` e `02_carga.sql` (com dados fictícios e casos de exceção) para a Entrega 3 em 27/11 e acompanhar a discussão sobre banco relacional e não relacional em 30/11.
