@@ -1,0 +1,4 @@
+Aula 15 – 04/12/2026 (Arquitetura em camadas)
+O que fiz: Estruturei a divisão do sistema em camadas (Apresentação, Domínio e Persistência), respeitando a regra de dependência voltada para o domínio, mapeando o fluxo completo de uma operação em seis passos e definindo a organização de pastas e a primeira fatia do projeto.
+Onde travei: Evitar misturar regras de negócio, acesso a dados ou detalhes de interface na camada errada ao planejar a implementação.
+O que vou fazer na próxima semana: Trabalhar na implementação do domínio e da persistência (07/12), apresentar a demonstração do incremento no Checkpoint 3 (11/12) e concluir o código funcional no repositório para a Entrega 4 em 21/12.
