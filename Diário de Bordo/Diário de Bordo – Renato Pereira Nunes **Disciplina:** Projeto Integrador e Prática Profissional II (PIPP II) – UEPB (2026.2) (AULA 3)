@@ -1,0 +1,4 @@
+Aula 3 – 25/09/2026 (Da entrevista aos requisitos)
+O que fiz: Trabalhei na conversão dos relatos da entrevista em requisitos funcionais (`RF`), não funcionais (`RNF`) e regras de negócio (`RN`), evitando verbos vagos como "gerenciar", definindo prioridades e origens e participando da revisão cruzada com a equipe vizinha[cite: 24, 26, 27, 29, 30, 32, 33].
+Onde travei: Separar com precisão o que é regra de negócio do que é requisito funcional e limitar a quantidade de requisitos marcados como essenciais
+O que vou fazer na próxima semana: Mover os requisitos para `/docs` no repositório, preencher o documento do Checkpoint 1 e realizar as entrevistas pendentes caso necessário
