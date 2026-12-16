@@ -1,0 +1,4 @@
+Aula 7 – 19/10/2026 (Classes e sequência)
+O que fiz: Avancei na modelagem UML a partir dos casos de uso utilizando o método dos substantivos para identificar classes, atributos tipados, visibilidade, relacionamentos e multiplicidades, alocando regras de negócio em métodos e estruturando diagramas de sequência com bloco alternativo (`alt`)[cite: 62, 63, 66, 67, 68, 72, 73, 76].
+Onde travei: Definir onde cada regra de negócio deve residir no modelo de classes e garantir que todas as mensagens do diagrama de sequência correspondam a métodos existentes.
+O que vou fazer na próxima semana: Publicar em `/docs` o diagrama de classes (editável e PNG), o dicionário de classes e dois diagramas de sequência até 23/10, fechando a Entrega 2 em 26/10.
