@@ -1,0 +1,4 @@
+Atividade Domiciliar (Reposição de 16/10/2026) – Casos de Uso UML
+O que fiz: Realizei a atividade de reposição do feriado do Dia do Professor (prazo 19/10 às 20h), revisando os fundamentos da UML, o teste da cadeira para casos de uso, a rastreabilidade com atores, a modelagem em PlantUML (`.puml` + `.png`) e a especificação com fluxos principais e alternativos[cite: 139, 141, 142, 143, 145, 146, 149].
+Onde travei: Evitar quebrar o sistema em passos internos ou CRUDs isolados em vez de objetivos do usuário e redigir fluxos alternativos ligados às regras de negócio
+O que vou fazer na próxima semana: Subir em `/docs` a rastreabilidade, o diagrama editável e PNG, a especificação dos casos de uso e o registro de mudanças nos requisitos visando a Entrega 2 (26/10).
