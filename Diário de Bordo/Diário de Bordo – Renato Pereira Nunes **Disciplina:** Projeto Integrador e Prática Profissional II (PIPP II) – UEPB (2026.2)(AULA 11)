@@ -1,0 +1,4 @@
+Aula 11 – 13/11/2026 (Transição para o banco e abertura do estágio)
+O que fiz: Iniciei a 2ª etapa mapeando classes, atributos, associações e herança para o modelo de dados, identificando chaves, tipos e decisões de nulidade/exclusão, além de acompanhar as orientações sobre Estágio Supervisionado e o registro semanal de atividades[cite: 80, 81, 82, 83, 84, 85, 86, 87, 93].
+Onde travei: Traduzir relacionamentos e herança sem perder informações e identificar pontos do modelo ainda pendentes de definição antes de ir para o banco.
+O que vou fazer na próxima semana: Responder ao formulário até 18/11, avançar para ER e normalização (16/11) e carga de dados SQL (23/11) com foco na Entrega 3 em 27/11.
