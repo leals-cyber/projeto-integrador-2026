@@ -1,68 +1,89 @@
 Diário de Bordo — Projeto Integrador e Prática Profissional II
-Descrições das aulas
-Aula 1 — Apresentação da disciplina e planejamento do projeto
 
-Na primeira aula, foi apresentada a disciplina Projeto Integrador e Prática Profissional II, explicando seus objetivos, funcionamento e atividades previstas para o semestre. Também foram apresentados os projetos que seriam desenvolvidos, as etapas de entrega, os critérios de avaliação e a importância de integrar os conhecimentos das outras disciplinas do curso. Além disso, foram discutidas a formação das equipes e a escolha de um problema real para desenvolver o sistema.
+Descrições das aulas 
 
+Aula 1 — Apresentação da disciplina
+O que fiz: Conheci os objetivos da disciplina, as atividades previstas para o semestre, os projetos que seriam desenvolvidos e os critérios de avaliação. Também participei das discussões sobre a formação das equipes e a escolha de um problema real.
 
+Onde travei: Tive algumas dúvidas sobre como seria o desenvolvimento do projeto e como organizar todas as etapas ao longo do semestre.
+
+O que vou fazer na próxima semana: Participar da organização da equipe, definir o problema que será trabalhado e começar a planejar o desenvolvimento do projeto.
 Aula 2 — Repositório, equipe e escolha do problema
+O que fiz: Trabalhei com minha equipe na escolha do problema do projeto e aprendi a utilizar o GitHub para organizar os arquivos. Conheci os conceitos básicos de Git, versionamento e criação de repositórios.
 
-Nesta aula, trabalhamos na escolha do problema que seria desenvolvido pelo grupo e aprendemos a organizar o projeto utilizando o GitHub. Foram apresentados conceitos de versionamento, criação de repositório, comandos básicos do Git e organização das pastas do projeto. Também foi discutida a importância de estabelecer um contrato de equipe, definindo responsabilidades, comunicação e compromissos de cada integrante.
+Onde travei: Tive algumas dificuldades para entender os comandos do Git e como enviar os arquivos corretamente para o GitHub.
 
-
+O que vou fazer na próxima semana: Continuar praticando os comandos do Git e organizar melhor o repositório e as responsabilidades da equipe.
 Aula 3 — Da entrevista aos requisitos
+O que fiz: Aprendi a transformar informações de entrevistas em requisitos para o sistema. Estudei os requisitos funcionais, não funcionais e as regras de negócio.
 
-A aula abordou como transformar as informações obtidas por meio de entrevistas em requisitos para o sistema. Aprendemos a diferenciar requisitos funcionais, não funcionais e regras de negócio, além de entender a importância de escrever requisitos claros, específicos e que possam ser testados. Também realizamos atividades de elaboração e revisão dos requisitos entre as equipes.
+Onde travei: Tive um pouco de dificuldade para diferenciar os tipos de requisitos e entender como escrever cada um de forma clara.
 
-
+O que vou fazer na próxima semana: Continuar praticando a identificação dos requisitos e melhorar a documentação do projeto.
 Aula 4 — Técnicas além da entrevista
+O que fiz: Conheci outras formas de levantar informações para desenvolver um sistema, como observação, questionários, análise de documentos e prototipagem em papel.
 
-Nesta aula, foram apresentadas outras técnicas para levantamento de requisitos, mostrando que a entrevista nem sempre é suficiente para compreender todas as necessidades do usuário. Foram estudadas técnicas como análise de documentos e artefatos, observação, prototipagem em papel e questionários. Cada equipe deveria identificar suas necessidades e escolher a técnica mais adequada para complementar as informações do projeto.
+Onde travei: Tive dúvidas sobre qual técnica seria mais adequada para identificar as necessidades dos usuários do nosso projeto.
 
-
+O que vou fazer na próxima semana: Analisar melhor as necessidades do projeto e utilizar as técnicas estudadas para complementar o levantamento de requisitos.
 Aula 5 — Documento de requisitos e revisão
+O que fiz: Trabalhei na revisão do documento de requisitos, aprendendo sobre critérios de aceite, prioridades, regras de negócio e restrições.
 
-A aula foi dedicada à finalização e revisão do documento de requisitos. Aprendemos sobre critérios de aceite, que ajudam a definir quando uma funcionalidade está concluída, e sobre a diferença entre requisitos, regras de negócio e restrições. Também trabalhamos na revisão dos documentos das equipes, verificando a clareza, a prioridade e a origem de cada requisito, preparando o material para o primeiro checkpoint.
+Onde travei: Tive algumas dificuldades para deixar os requisitos mais específicos e definir critérios que comprovassem quando uma funcionalidade estaria concluída.
 
-
+O que vou fazer na próxima semana: Revisar os requisitos do projeto, corrigir possíveis erros e melhorar a documentação para as próximas etapas.
 Aula 6 — Modelagem UML e casos de uso
+O que fiz: Estudei a linguagem UML e aprendi a construir diagramas de casos de uso, identificando atores, funcionalidades e a fronteira do sistema.
 
-Nesta etapa, estudamos os conceitos de UML e a importância da modelagem antes da programação. O conteúdo apresentou o diagrama de casos de uso, seus elementos principais, como atores, casos de uso e fronteira do sistema. Também aprendemos a relacionar os requisitos aos objetivos dos usuários e a descrever os fluxos principais e alternativos de cada caso de uso.
+Onde travei: Tive dificuldade para identificar corretamente os atores e relacioná-los com as funcionalidades do sistema.
 
-
+O que vou fazer na próxima semana: Praticar a construção dos diagramas de casos de uso e revisar os fluxos principais e alternativos.
 Aula 7 — Diagrama de classes e sequência
+O que fiz: Aprendi a identificar classes, atributos, métodos e relacionamentos. Também estudei os conceitos de associação, herança, agregação, composição e multiplicidade, além do diagrama de sequência.
 
-Nesta aula, aprendemos a transformar os casos de uso em classes, identificando atributos, métodos e relacionamentos entre elas. Também estudamos os conceitos de associação, agregação, composição, herança e multiplicidade. Além disso, foi apresentado o diagrama de sequência, que demonstra a comunicação entre as partes do sistema durante a execução de uma funcionalidade.
+Onde travei: Tive algumas dificuldades para compreender os relacionamentos entre as classes e identificar quando utilizar cada tipo de relacionamento.
 
+O que vou fazer na próxima semana: Revisar os diagramas e praticar a identificação das classes e seus relacionamentos dentro do projeto.
 Aula 8 — Organização dos temas e cronograma
+O que fiz: Conheci o planejamento dos conteúdos da disciplina e as datas previstas para cada atividade e etapa do projeto.
 
-Durante a aula, o professor apresentou os temas que seriam trabalhados ao longo da disciplina e explicou como seria feita a organização desses assuntos. Também foram informadas as datas previstas para cada tema, permitindo que a turma compreendesse o planejamento das próximas atividades e acompanhasse o cronograma do projeto.
+Onde travei: Tive algumas dúvidas sobre a organização das entregas e como cada conteúdo seria aplicado no desenvolvimento do projeto.
 
+O que vou fazer na próxima semana: Acompanhar o cronograma, organizar as atividades pendentes e continuar desenvolvendo o projeto com a equipe.
 Aula 11 — Transição para o banco de dados e abertura do estágio
+O que fiz: Aprendi a transformar o diagrama de classes em um modelo de banco de dados, relacionando classes com tabelas, atributos com colunas e identificando chaves primárias e estrangeiras. Também recebi orientações sobre o estágio supervisionado e seu relatório.
 
-A aula abordou a transformação do diagrama de classes em um modelo de banco de dados. Foram explicadas as relações entre classes, atributos, tabelas, colunas e chaves estrangeiras, além das possibilidades de representação da herança no banco. Também houve orientações sobre o acompanhamento do estágio supervisionado e a elaboração do relatório, destacando a importância de registrar as atividades realizadas e relacionar a teoria com a prática.
+Onde travei: Tive algumas dificuldades para entender como transformar os relacionamentos do diagrama de classes em relacionamentos no banco de dados.
 
-
+O que vou fazer na próxima semana: Continuar praticando a modelagem do banco de dados e organizar os registros e documentos relacionados ao estágio.
 Aula 12 — Normalização de banco de dados
+O que fiz: Estudei a normalização de banco de dados e conheci a primeira, segunda e terceira formas normais. Aprendi como organizar as tabelas para evitar repetições e inconsistências nas informações.
 
-Nesta aula, estudamos a normalização de banco de dados e sua importância para organizar as informações e evitar repetições e inconsistências. Foram apresentadas a primeira, segunda e terceira formas normais, utilizando exemplos para compreender como dividir os dados corretamente entre as tabelas.
+Onde travei: Tive dificuldade para diferenciar as formas normais e entender como aplicá-las corretamente nas tabelas.
 
+O que vou fazer na próxima semana: Praticar a normalização utilizando exemplos e revisar a estrutura do banco de dados do projeto.
 Aula 13 — SQL e criação do banco de dados
+O que fiz: Aprendi a utilizar comandos SQL para criar tabelas e organizar os dados do banco. Também estudei tipos de dados, chaves primárias, chaves estrangeiras e restrições.
 
-Nesta aula, aprendemos a transformar o modelo de dados em comandos SQL para criar as tabelas do banco. Estudamos os tipos de dados, as chaves primárias e estrangeiras e as restrições, como NOT NULL, UNIQUE e CHECK. Também realizamos atividades de elaboração dos scripts para criação das tabelas e inserção de dados fictícios.
+Onde travei: Tive algumas dificuldades para entender a utilização de determinadas restrições e relacionar corretamente as tabelas.
 
+O que vou fazer na próxima semana: Praticar os comandos SQL, criar novas tabelas e testar a inserção de dados fictícios no banco.
 Aula 15 — Arquitetura em camadas e separação de responsabilidades
+O que fiz: Aprendi como organizar um sistema em diferentes camadas, separando as responsabilidades de cada parte do código. Também trabalhei os conceitos de domínio e persistência.
 
-A aula abordou a organização de um sistema em camadas, separando suas responsabilidades para facilitar o desenvolvimento, a manutenção e a compreensão do código.
+Onde travei: Tive algumas dificuldades para entender como dividir corretamente as funcionalidades entre as camadas e como elas se comunicam.
 
-Também foram trabalhadas a implementação da camada de domínio e da persistência, além da preparação para a demonstração do sistema e a entrega do código funcional em um repositório.
-
+O que vou fazer na próxima semana: Continuar praticando a organização do código e avançar na implementação das camadas do sistema.
 Aula 16 — Domínio e persistência: do papel ao código
+O que fiz: Estudei como transformar a modelagem e o planejamento do sistema em código, relacionando os conceitos de domínio e persistência com a implementação prática do projeto.
 
-Nesta aula, foi abordado o tema domínio e persistência, trabalhando a passagem da modelagem e do planejamento realizados no papel para sua implementação no código. O conteúdo relacionou os conceitos desenvolvidos durante o projeto com a construção prática do sistema.
+Onde travei: Tive algumas dificuldades para compreender como os elementos que foram planejados nos diagramas deveriam ser representados no código.
 
+O que vou fazer na próxima semana: Continuar a implementação do sistema, revisar as classes criadas e praticar a integração com a camada de persistência.
 Aula 18 — Cadastro de Clientes em Java
+O que fiz: Recebi um material compactado em formato ZIP, contendo arquivos, pastas e um tutorial sobre como realizar o cadastro de clientes utilizando Java. O conteúdo também apresentou uma relação prática com a disciplina de Banco de Dados.
 
-Nesta aula, o professor enviou um documento em uma pasta zip, onde estaria arquivos e pastas e um tutorial para cadastrar clientes em Java, esse material teve conexão com a matéria banco de dados.
+Onde travei: Preciso compreender melhor a organização dos arquivos e como funciona a comunicação entre Java e o banco de dados durante o cadastro de clientes.
 
+O que vou fazer na próxima semana: Seguir o tutorial, analisar os arquivos disponibilizados pelo professor e praticar a implementação do cadastro de clientes em Java.
  
