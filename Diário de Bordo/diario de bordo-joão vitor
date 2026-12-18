@@ -1,0 +1,100 @@
+Diário de Bordo — Projeto Integrador e Prática Profissional II
+Aluno: João Vitor
+
+Aula 1 — Apresentação da disciplina
+O que fiz: Entendi os propósitos da disciplina, o cronograma de atividades do semestre, os projetos propostos e a forma de avaliação. Também interagi nos debates iniciais para a divisão dos grupos e definição de um problema real a ser solucionado.
+
+Onde travei: Fiquei um pouco inseguro sobre a dinâmica de execução do projeto e a melhor maneira de gerenciar cada etapa ao longo do semestre.
+
+O que vou fazer na próxima semana: Me engajar na estruturação da equipe, ajudar a fechar o tema do problema e dar início ao planejamento das atividades.
+
+Aula 2 — Repositório, equipe e escolha do problema
+O que fiz: Defini junto ao grupo o problema central do nosso projeto e dei os primeiros passos com o GitHub para centralizar os arquivos. Aprendi as noções fundamentais de Git, controle de versão e criação de repositórios.
+
+Onde travei: Encontrei alguns obstáculos ao lidar com os comandos do Git e no processo de subir os arquivos corretamente para o repositório remoto no GitHub.
+
+O que vou fazer na próxima semana: Praticar mais os comandos do Git no terminal, aprimorar a estrutura do repositório e alinhar as tarefas de cada membro.
+
+Aula 3 — Da entrevista aos requisitos
+O que fiz: Compreendi o processo de converter relatos de entrevistas em requisitos técnicos de software, abordando requisitos funcionais, não funcionais e regras de negócio.
+
+Onde travei: Senti certa dificuldade para separar com precisão cada categoria de requisito e redigi-los de maneira objetiva e sem ambiguidade.
+
+O que vou fazer na próxima semana: Exercitar a extração e classificação de requisitos e refinar a documentação inicial do nosso sistema.
+
+Aula 4 — Técnicas além da entrevista
+O que fiz: Explorei alternativas para a coleta de dados além das entrevistas, incluindo observação de campo, aplicação de questionários, estudo de documentos existentes e prototipagem em papel.
+
+Onde travei: Tive dúvida sobre quais dessas abordagens trariam os melhores resultados para mapear o que os usuários do nosso projeto realmente precisam.
+
+O que vou fazer na próxima semana: Avaliar o contexto do nosso problema e aplicar essas técnicas extras para enriquecer o levantamento de requisitos.
+
+Aula 5 — Documento de requisitos e revisão
+O que fiz: Participei da revisão detalhada do documento de requisitos, aprofundando o entendimento sobre critérios de aceite, priorização, regras de negócio e restrições técnicas.
+
+Onde travei: Foi desafiador tornar as descrições mais precisas e estabelecer critérios objetivos que indicassem claramente quando uma entrega estaria pronta.
+
+O que vou fazer na próxima semana: Fazer uma nova leitura crítica dos requisitos, ajustar inconsistências e deixar a documentação sólida para as fases seguintes.
+
+Aula 6 — Modelagem UML e casos de uso
+O que fiz: Estudei os fundamentos da UML e pratiquei a elaboração de diagramas de casos de uso, mapeando os atores, as funcionalidades principais e os limites do sistema.
+
+Onde travei: Tive um pouco de trabalho para definir corretamente quem são os atores externos e ligá-los de forma coerente aos respectivos casos de uso.
+
+O que vou fazer na próxima semana: Treinar mais a criação de diagramas de casos de uso e detalhar melhor os fluxos principais e alternativos.
+
+Aula 7 — Diagrama de classes e sequência
+O que fiz: Aprendi a estruturar classes com seus atributos, métodos e ligações. Vi também conceitos como associação, herança, agregação, composição, multiplicidade e o diagrama de sequência.
+
+Onde travei: Senti dificuldade em diferenciar os tipos de relacionamento entre classes e saber exatamente qual aplicar em cada cenário.
+
+O que vou fazer na próxima semana: Revisitar esses diagramas e treinar o mapeamento das classes e suas conexões diretamente no escopo do nosso projeto.
+
+Aula 8 — Organização dos temas e cronograma
+O que fiz: Tive acesso ao planejamento geral dos assuntos da disciplina e às datas-chave para as entregas e marcos do projeto.
+
+Onde travei: Fiquei em dúvida sobre como encaixar todas as entregas no prazo e de que forma cada conteúdo teórico se conectaria à prática do projeto.
+
+O que vou fazer na próxima semana: Monitorar de perto o calendário, colocar em dia as pendências e manter o ritmo de desenvolvimento com o grupo.
+
+Aula 11 — Transição para o banco de dados e abertura do estágio
+O que fiz: Aprendi a converter o diagrama de classes em um modelo relacional de banco de dados, traduzindo classes em tabelas, atributos em colunas e definindo chaves primárias e estrangeiras. Também recebi as instruções sobre o estágio supervisionado e a elaboração do relatório.
+
+Onde travei: Encontrei dificuldade na hora de transpor os relacionamentos do modelo orientado a objetos para as ligações entre tabelas no banco de dados.
+
+O que vou fazer na próxima semana: Exercitar a modelagem relacional e deixar encaminhada a documentação referente ao estágio.
+
+Aula 12 — Normalização de banco de dados
+O que fiz: Estudei o processo de normalização, passando pela Primeira (1FN), Segunda (2FN) e Terceira Formas Normais (3FN), com o objetivo de eliminar redundâncias e anomalias nos dados.
+
+Onde travei: Tive dificuldade para distinguir as regras exatas de cada forma normal e aplicá-las na prática sem perder informações.
+
+O que vou fazer na próxima semana: Resolver exercícios práticos de normalização e revisar a modelagem das tabelas do nosso projeto.
+
+Aula 13 — SQL e criação do banco de dados
+O que fiz: Pratiquei comandos SQL voltados à criação de tabelas e estruturação do banco, explorando tipos de dados, chaves primárias, chaves estrangeiras e constraints (restrições).
+
+Onde travei: Tive algumas dúvidas sobre o funcionamento de determinadas restrições e como garantir o relacionamento correto entre as tabelas via SQL.
+
+O que vou fazer na próxima semana: Treinar mais a escrita de scripts SQL, criar novas tabelas e testar o cadastro de registros fictícios.
+
+Aula 15 — Arquitetura em camadas e separação de responsabilidades
+O que fiz: Compreendi a importância de estruturar o software em camadas independentes, distribuindo bem as responsabilidades do código, com foco especial em domínio e persistência.
+
+Onde travei: Senti dificuldade para definir exatamente onde cada lógica deve ficar e como estabelecer a comunicação limpa entre as diferentes camadas.
+
+O que vou fazer na próxima semana: Exercitar essa divisão modular no código e dar andamento à implementação das camadas do nosso projeto.
+
+Aula 16 — Domínio e persistência: do papel ao código
+O que fiz: Vi na prática como levar a modelagem planejada para o código-fonte, conectando os conceitos de domínio e persistência diretamente à implementação do sistema.
+
+Onde travei: Tive certa dificuldade para visualizar como cada elemento desenhado nos diagramas se traduz em classes e métodos reais no código.
+
+O que vou fazer na próxima semana: Avançar na codificação, revisar as classes já criadas e reforçar a integração com a camada de persistência.
+
+Aula 18 — Cadastro de Clientes em Java
+O que fiz: Baixei o material em arquivo ZIP contendo os códigos-base, pastas e um roteiro passo a passo para implementar um cadastro de clientes em Java integrado à disciplina de Banco de Dados.
+
+Onde travei: Preciso estudar com mais calma a estrutura de diretórios do projeto e entender como ocorre a ponte de comunicação entre o Java e o banco de dados nas operações de cadastro.
+
+O que vou fazer na próxima semana: Executar o tutorial com atenção, explorar os arquivos fornecidos pelo professor e praticar a implementação completa do cadastro de clientes em Java.
